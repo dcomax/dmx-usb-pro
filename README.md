@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D14.0.0-brightgreen)](https://nodejs.org/)
 
-A professional Node.js library for controlling DMX USB Pro and compatible devices (including **Intech DMX USB Pro**) that use the dual-baud Enttec protocol.
+A Node.js library for controlling DMX USB Pro and compatible devices (including **Intech DMX USB Pro**) that use the dual-baud Enttec protocol.
 
 > 🎭 **Tested and verified** with Intech DMX USB Pro hardware! This library solves compatibility issues that plague other DMX libraries.
 
