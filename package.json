@@ -18,7 +18,8 @@
     "start": "node Test.js",
     "test": "node Test.js",
     "demo": "node Test.js",
-    "simple": "node examples/simple-alternating.js"
+    "simple": "node examples/simple-alternating.js",
+    "test:rgbaw": "node test-rgbaw-uv.js"
   },
   "keywords": [
     "dmx",
